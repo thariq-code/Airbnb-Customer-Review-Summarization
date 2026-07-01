@@ -177,7 +177,7 @@ The project generates:
 
 B.Sc Artificial Intelligence & Machine Learning
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/thariq-code
 
 ---
 
